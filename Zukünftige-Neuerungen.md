@@ -1,1 +1,7 @@
+- weitere deutsche Zahlungsanbieter hinzufügen (secupay und klarna sind bereits in der Vorgängerversion implementiert)
+- Datenaustausch zur Karte von morgen ermöglichen (bereits in der API vorbereitet)
 - Login with GitLab, Google und Apple
+- Erweiterung zu einer Ideen-/Visionen-/Projektplattform (Plattform für Crowdmaking/-sourcing/-funding)
+- Projektpatenschaften einführen
+- Login with GitLab, Google und Apple
+- eine mobile App entwickeln
