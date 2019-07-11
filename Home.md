@@ -1,1 +1,11 @@
-Welcome to the goteo wiki!
+Hier wird eine internationale (insbesondere deutsche) Version der Crowdfunding Platform 'Goteo' entwickelt.
+
+Die Übersetzungen werden in einem eigens dafür erstellten Crowdin-Projekt verwaltet und sind zum Großteil abgeschlossen
+
+Folgende Zahlungsanbieter sind in einer Vorgängerversion (V3.0.8) bereits implementiert:
+- secupay (Treuhandkonten)
+- larna (ehemals sofort)
+ 
+Weitere mögliche Zahlungsanbieter:
+- Stripe
+
