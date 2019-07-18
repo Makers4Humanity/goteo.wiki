@@ -1,3 +1,5 @@
+-> derzeit noch viel zu konkret, für gerne erst mal etwas abstrakter starten...
+
 ### Was wollen wir bewirken?
 - Steigerung der Sichtbarkeit interessanter Projekte der Wandelbewegung und Verbesserung der Kommunikation sämtlicher Akteure untereinander 
 
