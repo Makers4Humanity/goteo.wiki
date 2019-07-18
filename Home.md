@@ -4,7 +4,7 @@ Die Übersetzungen werden in einem eigens dafür erstellten Crowdin-Projekt verw
 
 ### Folgende Zahlungsanbieter sind in einer Vorgängerversion (V3.0.8) bereits implementiert:
 - secupay (Treuhandkonten)
-- larna (ehemals sofort)
+- klarna (ehemals sofort)
  
 ### Weitere mögliche Zahlungsanbieter:
 - Stripe
