@@ -8,3 +8,6 @@ Folgende Zahlungsanbieter sind in einer Vorgängerversion (V3.0.8) bereits imple
  
 Weitere mögliche Zahlungsanbieter:
 - Stripe
+
+[Unsere Wertegrundlagen](https://github.com/Makers4Humanity/goteo/wiki/Unsere-Wertegrundlagen)
+[Zukünftige Neuerungen](https://github.com/Makers4Humanity/goteo/wiki/Zukünftige-Neuerungen)
