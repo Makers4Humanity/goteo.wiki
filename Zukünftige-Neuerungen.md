@@ -1,6 +1,6 @@
 - **Spendenfunktion: Projektinitiatoren und Unterstützer können auf der Plattform auch projektfreie Spenden auf Einmalbasis und monatlich erhalten. Dazu muss das Profil entsprechend erweitert werden (ähnlich patreon und patrons4change)**
 - **mehr Crowdsoucing: Bedürfnisse können optional mit ‚Spende‘ markiert werden. Gespendete Bedürfnisse werden in der Übersicht der Fundingsumme als prozentualer Anteil angezeigt. Dieser prozentuale Anteil wird auch im öffentlichen Profil von Unterstützern angezeigt**
-- **Verknüpfung mit (offenen) Projektmanagement-Tools (Github, Gitlab, WeKan, Wechange). Nicht nur SSO, sondern auch die automatische Erstellung des Goteo-Projekts und Einladung der Teammitglieder (Unterstützer)
+- **Verknüpfung mit (offenen) Projektmanagement-Tools (Github, Gitlab, WeKan, Wechange). Nicht nur SSO, sondern auch die automatische Erstellung des Goteo-Projekts und Einladung der Teammitglieder (Unterstützer)**
 - **Einbindung verschiedener Digital-/Lokalwährungen und des Klimabonus**
 - Spenden ohne Registierung (juristisch überhaupt zulässig in Deutschland? Muss noch geklärt werden)
 - direkte Spendenmöglichkeit an den Plattformbetreiber ohne Umweg über den Pool
